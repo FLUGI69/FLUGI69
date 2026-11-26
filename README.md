@@ -174,6 +174,7 @@ A practical deployment guide built from real-world server setup experience.
 | **FUNDEXT** [fundext.ai](https://fundext.ai) | Trading analytics and coaching platform: real-time charts with a demo-account trade panel, trade journal, AI coach, economic calendar, subscriptions | `Python` `PostgreSQL` `Redis` `WebSocket` `TradingView` `Stripe` |
 | **Orderflow Indicators** | Order-flow and trading indicators for Quantower: volume profiles, session levels and a trade panel with OCO, break-even and trailing stops | `C#` `.NET` `Quantower` |
 | **TradingAlgo** *(AI expansion planned)* | Algorithmic trading engine implementing Smart Money Concepts (SMC) - Market Structure Analysis, BOS detection, Order Block & Stop Hunt identification | `Python` `Algo Trading` `SMC` `AI (planned)` |
+| **Cooltech Web** [coolsilver.app](https://coolsilver.app) | Live business platform for an industrial refrigeration and marine service company: client portal, quotations, proformas and worksheets signed on site, an AI mail pipeline (leads, boat schedules, supplier invoices), warehouse, calendars and a live admin monitor, in 11 languages | `Python` `FastWeb` `MySQL` `Redis` `WebSocket` `Claude AI` `HAProxy` |
 | **Cooltech App** | Full business management application - built from day one, still actively maintained | `Python` `GUI` `WebSocket` |
 | **Cooltech WebSocket** | Real-time data layer for the Cooltech ecosystem | `Python` `WebSocket` `Async` |
 | **SMC Traders Platform** | Web-based platform for Smart Money Concept traders | `Python` `CSS` `HTML` `Web` |
